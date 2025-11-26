@@ -1,0 +1,943 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Top 10 Film Terbaik - Linktree</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);
+            background-size: 400% 400%;
+            animation: gradientShift 45s ease-in-out infinite;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        @keyframes gradientShift {
+            0% {
+                background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);
+            }
+            5% {
+                background: linear-gradient(135deg, #aeeeed 0%, #fedad7 100%);
+            }
+            10% {
+                background: linear-gradient(135deg, #b5eeeb 0%, #feddd0 100%);
+            }
+            15% {
+                background: linear-gradient(135deg, #c2efed 0%, #fee1ce 100%);
+            }
+            20% {
+                background: linear-gradient(135deg, #d4f1f4 0%, #ffe5d9 100%);
+            }
+            25% {
+                background: linear-gradient(135deg, #e0f2f3 0%, #ffecd2 100%);
+            }
+            30% {
+                background: linear-gradient(135deg, #ffecd2 0%, #fce2be 100%);
+            }
+            35% {
+                background: linear-gradient(135deg, #ffdfba 0%, #fccdad 100%);
+            }
+            40% {
+                background: linear-gradient(135deg, #ffc3a0 0%, #fcb69f 100%);
+            }
+            45% {
+                background: linear-gradient(135deg, #ffb5a0 0%, #ffafbd 100%);
+            }
+            50% {
+                background: linear-gradient(135deg, #ff9a9e 0%, #fdb9d6 100%);
+            }
+            55% {
+                background: linear-gradient(135deg, #ffa6c9 0%, #fec5e5 100%);
+            }
+            60% {
+                background: linear-gradient(135deg, #fdb5d8 0%, #fecfef 100%);
+            }
+            65% {
+                background: linear-gradient(135deg, #e8c5eb 0%, #d3d5f0 100%);
+            }
+            70% {
+                background: linear-gradient(135deg, #c8ceee 0%, #c2e0f7 100%);
+            }
+            75% {
+                background: linear-gradient(135deg, #b5d8f5 0%, #c2e9fb 100%);
+            }
+            80% {
+                background: linear-gradient(135deg, #b8e6d5 0%, #b8ebe8 100%);
+            }
+            85% {
+                background: linear-gradient(135deg, #c1edd9 0%, #b5efc5 100%);
+            }
+            90% {
+                background: linear-gradient(135deg, #d4fc79 0%, #b8edba 100%);
+            }
+            95% {
+                background: linear-gradient(135deg, #bef3c8 0%, #a8edd5 100%);
+            }
+            100% {
+                background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);
+            }
+        }
+
+        .container {
+            max-width: 600px;
+            width: 100%;
+            background: linear-gradient(145deg, #ffffff 0%, #f0f9ff 100%);
+            border-radius: 30px;
+            padding: 40px 30px;
+            box-shadow: 0 20px 60px rgba(168, 237, 234, 0.4);
+            border: 2px solid rgba(255, 255, 255, 0.8);
+            animation: containerFloat 6s ease-in-out infinite;
+        }
+
+        @keyframes containerFloat {
+            0%, 100% {
+                transform: translateY(0px);
+                box-shadow: 0 20px 60px rgba(168, 237, 234, 0.4);
+            }
+            50% {
+                transform: translateY(-10px);
+                box-shadow: 0 30px 70px rgba(168, 237, 234, 0.5);
+            }
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 35px;
+        }
+
+        .icon {
+            font-size: 60px;
+            margin-bottom: 15px;
+            transition: transform 0.3s ease;
+        }
+
+        .icon.animate {
+            animation: iconBounce 0.6s ease;
+        }
+
+        @keyframes iconBounce {
+            0% { transform: scale(1) rotate(0deg); }
+            25% { transform: scale(1.3) rotate(-10deg); }
+            50% { transform: scale(0.9) rotate(10deg); }
+            75% { transform: scale(1.2) rotate(-5deg); }
+            100% { transform: scale(1) rotate(0deg); }
+        }
+
+        h1 {
+            background: linear-gradient(90deg, #ff6b6b, #f9ca24, #6ab04c, #4834df, #eb4d4b, #ff9ff3);
+            background-size: 300% 300%;
+            animation: rainbowText 8s ease-in-out infinite;
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            font-size: 28px;
+            margin-bottom: 10px;
+            font-weight: 700;
+        }
+
+        @keyframes rainbowText {
+            0% {
+                background-position: 0% 50%;
+            }
+            50% {
+                background-position: 100% 50%;
+            }
+            100% {
+                background-position: 0% 50%;
+            }
+        }
+
+        .subtitle {
+            color: #718096;
+            font-size: 16px;
+        }
+
+        .links {
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+
+        .link-button {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            background-size: 400% 400%;
+            animation: buttonGradient 45s ease-in-out infinite;
+            color: white;
+            padding: 18px 25px;
+            border-radius: 15px;
+            font-size: 18px;
+            font-weight: 600;
+            text-align: center;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(102, 126, 234, 0.4);
+            position: relative;
+            overflow: hidden;
+            cursor: pointer;
+            border: none;
+            width: 100%;
+        }
+
+        @keyframes buttonGradient {
+            0% {
+                background: linear-gradient(135deg, #4a5fd8 0%, #5a3280 100%);
+            }
+            5% {
+                background: linear-gradient(135deg, #4d66d8 0%, #613c86 100%);
+            }
+            10% {
+                background: linear-gradient(135deg, #506dd8 0%, #68468c 100%);
+            }
+            15% {
+                background: linear-gradient(135deg, #5875d9 0%, #6f5294 100%);
+            }
+            20% {
+                background: linear-gradient(135deg, #607dda 0%, #765e9c 100%);
+            }
+            25% {
+                background: linear-gradient(135deg, #6885db 0%, #7d6aa4 100%);
+            }
+            30% {
+                background: linear-gradient(135deg, #708bdc 0%, #8475ac 100%);
+            }
+            35% {
+                background: linear-gradient(135deg, #788ddd 0%, #8b7cb3 100%);
+            }
+            40% {
+                background: linear-gradient(135deg, #808bde 0%, #9281ba 100%);
+            }
+            45% {
+                background: linear-gradient(135deg, #8885df 0%, #9984c1 100%);
+            }
+            50% {
+                background: linear-gradient(135deg, #907be0 0%, #a085c8 100%);
+            }
+            55% {
+                background: linear-gradient(135deg, #8c7ede 0%, #9b88c6 100%);
+            }
+            60% {
+                background: linear-gradient(135deg, #8881dc 0%, #968bc4 100%);
+            }
+            65% {
+                background: linear-gradient(135deg, #8484da 0%, #918ec2 100%);
+            }
+            70% {
+                background: linear-gradient(135deg, #7a7fd8 0%, #8491c0 100%);
+            }
+            75% {
+                background: linear-gradient(135deg, #707bd7 0%, #7794bd 100%);
+            }
+            80% {
+                background: linear-gradient(135deg, #6677d6 0%, #6a97ba 100%);
+            }
+            85% {
+                background: linear-gradient(135deg, #5c73d5 0%, #5d8aad 100%);
+            }
+            90% {
+                background: linear-gradient(135deg, #526fd4 0%, #507da0 100%);
+            }
+            95% {
+                background: linear-gradient(135deg, #4869d3 0%, #5b6f93 100%);
+            }
+            100% {
+                background: linear-gradient(135deg, #4a5fd8 0%, #5a3280 100%);
+            }
+        }
+
+        .link-button::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.3), transparent);
+            transition: left 0.5s;
+        }
+
+        .link-button:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 6px 25px rgba(102, 126, 234, 0.6);
+        }
+
+        .link-button:hover::before {
+            left: 100%;
+        }
+
+        .link-button:active {
+            transform: translateY(-1px);
+        }
+
+        .emoji {
+            margin-right: 10px;
+            font-size: 22px;
+            display: inline-block;
+            animation: emojiWiggle 2s ease-in-out infinite;
+        }
+
+        @keyframes emojiWiggle {
+            0%, 100% { transform: rotate(0deg); }
+            25% { transform: rotate(-5deg); }
+            75% { transform: rotate(5deg); }
+        }
+
+        .footer {
+            text-align: center;
+            margin-top: 30px;
+            color: #a0aec0;
+            font-size: 14px;
+            animation: footerPulse 3s ease-in-out infinite;
+        }
+
+        @keyframes footerPulse {
+            0%, 100% { opacity: 0.7; }
+            50% { opacity: 1; }
+        }
+
+        /* Modal Styles */
+        .modal {
+            display: none;
+            position: fixed;
+            z-index: 1000;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.6);
+            animation: fadeIn 0.3s ease;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        @keyframes slideUp {
+            from { 
+                opacity: 0;
+                transform: translateY(50px);
+            }
+            to { 
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .modal-content {
+            background: white;
+            margin: 10% auto;
+            padding: 40px 30px;
+            border-radius: 25px;
+            width: 90%;
+            max-width: 500px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.4);
+            animation: slideUp 0.4s ease;
+            position: relative;
+        }
+
+        .close {
+            position: absolute;
+            right: 20px;
+            top: 20px;
+            font-size: 32px;
+            font-weight: bold;
+            color: #718096;
+            cursor: pointer;
+            transition: color 0.3s;
+            line-height: 1;
+        }
+
+        .close:hover {
+            color: #2d3748;
+        }
+
+        .modal-header {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .modal-icon {
+            font-size: 50px;
+            margin-bottom: 15px;
+        }
+
+        .modal-title {
+            color: #2d3748;
+            font-size: 24px;
+            font-weight: 700;
+            margin-bottom: 10px;
+        }
+
+        .modal-subtitle {
+            color: #718096;
+            font-size: 15px;
+        }
+
+        .modal-links {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+
+        .modal-link {
+            background: linear-gradient(135deg, #ff6b6b 0%, #ee5a6f 100%);
+            color: white;
+            padding: 18px 25px;
+            border-radius: 15px;
+            text-decoration: none;
+            font-size: 17px;
+            font-weight: 600;
+            text-align: center;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(255, 107, 107, 0.4);
+            display: block;
+            position: relative;
+            overflow: hidden;
+            border: none;
+            cursor: pointer;
+            width: 100%;
+        }
+
+        .modal-link::after {
+            content: '✨';
+            position: absolute;
+            right: 20px;
+            top: 50%;
+            transform: translateY(-50%);
+            opacity: 0;
+            transition: all 0.3s ease;
+        }
+
+        .modal-link:hover {
+            transform: translateY(-3px) scale(1.02);
+            box-shadow: 0 6px 25px rgba(255, 107, 107, 0.6);
+        }
+
+        .modal-link:hover::after {
+            opacity: 1;
+            right: 15px;
+        }
+
+        .modal-link:active {
+            animation: modalLinkBounce 0.3s ease;
+        }
+
+        @keyframes modalLinkBounce {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(0.95); }
+        }
+
+        @media (max-width: 480px) {
+            .container {
+                padding: 30px 20px;
+            }
+
+            h1 {
+                font-size: 24px;
+            }
+
+            .link-button {
+                font-size: 16px;
+                padding: 16px 20px;
+            }
+
+            .modal-content {
+                margin: 20% auto;
+                padding: 35px 25px;
+            }
+
+            .modal-title {
+                font-size: 22px;
+            }
+
+            .modal-link {
+                font-size: 16px;
+                padding: 16px 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="icon">🎬</div>
+            <h1>Top 10 Film Terbaik</h1>
+            <p class="subtitle">di Berbagai Genre</p>
+        </div>
+
+        <div class="links">
+            <button class="link-button" onclick="openModal('action')">
+                <span class="emoji">💥</span>
+                Film Action Terbaik
+            </button>
+
+            <button class="link-button" onclick="openModal('horror')">
+                <span class="emoji">👻</span>
+                Film Horror Terbaik
+            </button>
+
+            <button class="link-button" onclick="openModal('scifi')">
+                <span class="emoji">🚀</span>
+                Film Sci-Fi Terbaik
+            </button>
+
+            <button class="link-button" onclick="openModal('animation')">
+                <span class="emoji">🎨</span>
+                Film Animasi Terbaik
+            </button>
+        </div>
+
+        <div class="footer">
+            <p>✨ Klik untuk melihat daftar lengkap ✨</p>
+        </div>
+    </div>
+
+    <!-- Modal Action -->
+    <div id="actionModal" class="modal" onclick="closeModalOutside(event, 'action')">
+        <div class="modal-content" onclick="event.stopPropagation()">
+            <span class="close" onclick="closeModal('action')">&times;</span>
+            <div class="modal-header">
+                <div class="modal-icon">💥</div>
+                <h2 class="modal-title">Film Action Terbaik</h2>
+                <p class="modal-subtitle">Pilih bagian yang ingin Anda lihat</p>
+            </div>
+            <div class="modal-links">
+                <button class="modal-link" onclick="openSubModal('action', 'top5')">
+                    <span class="emoji">🏆</span>
+                    Bagian 1 - Film Peringkat 1-5
+                </button>
+                <button class="modal-link" onclick="openSubModal('action', 'top10')">
+                    <span class="emoji">⭐</span>
+                    Bagian 2 - Film Peringkat 6-10
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal Horror -->
+    <div id="horrorModal" class="modal" onclick="closeModalOutside(event, 'horror')">
+        <div class="modal-content" onclick="event.stopPropagation()">
+            <span class="close" onclick="closeModal('horror')">&times;</span>
+            <div class="modal-header">
+                <div class="modal-icon">👻</div>
+                <h2 class="modal-title">Film Horror Terbaik</h2>
+                <p class="modal-subtitle">Pilih bagian yang ingin Anda lihat</p>
+            </div>
+            <div class="modal-links">
+                <button class="modal-link" onclick="openSubModal('horror', 'top5')">
+                    <span class="emoji">🏆</span>
+                    Bagian 1 - Film Peringkat 1-5
+                </button>
+                <button class="modal-link" onclick="openSubModal('horror', 'top10')">
+                    <span class="emoji">⭐</span>
+                    Bagian 2 - Film Peringkat 6-10
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal Sci-Fi -->
+    <div id="scifiModal" class="modal" onclick="closeModalOutside(event, 'scifi')">
+        <div class="modal-content" onclick="event.stopPropagation()">
+            <span class="close" onclick="closeModal('scifi')">&times;</span>
+            <div class="modal-header">
+                <div class="modal-icon">🚀</div>
+                <h2 class="modal-title">Film Sci-Fi Terbaik</h2>
+                <p class="modal-subtitle">Pilih bagian yang ingin Anda lihat</p>
+            </div>
+            <div class="modal-links">
+                <button class="modal-link" onclick="openSubModal('scifi', 'top5')">
+                    <span class="emoji">🏆</span>
+                    Bagian 1 - Film Peringkat 1-5
+                </button>
+                <button class="modal-link" onclick="openSubModal('scifi', 'top10')">
+                    <span class="emoji">⭐</span>
+                    Bagian 2 - Film Peringkat 6-10
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal Animation -->
+    <div id="animationModal" class="modal" onclick="closeModalOutside(event, 'animation')">
+        <div class="modal-content" onclick="event.stopPropagation()">
+            <span class="close" onclick="closeModal('animation')">&times;</span>
+            <div class="modal-header">
+                <div class="modal-icon">🎨</div>
+                <h2 class="modal-title">Film Animasi Terbaik</h2>
+                <p class="modal-subtitle">Pilih bagian yang ingin Anda lihat</p>
+            </div>
+            <div class="modal-links">
+                <button class="modal-link" onclick="openSubModal('animation', 'top5')">
+                    <span class="emoji">🏆</span>
+                    Bagian 1 - Film Peringkat 1-5
+                </button>
+                <button class="modal-link" onclick="openSubModal('animation', 'top10')">
+                    <span class="emoji">⭐</span>
+                    Bagian 2 - Film Peringkat 6-10
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Sub-Modal untuk list film -->
+    <div id="subModal" class="modal" onclick="closeSubModalOutside(event)">
+        <div class="modal-content" onclick="event.stopPropagation()">
+            <span class="close" onclick="closeSubModal()">&times;</span>
+            <div class="modal-header">
+                <div class="modal-icon" id="subModalIcon">🎬</div>
+                <h2 class="modal-title" id="subModalTitle">Daftar Film</h2>
+                <p class="modal-subtitle" id="subModalSubtitle">Top film pilihan</p>
+            </div>
+            <div class="modal-links" id="subModalContent">
+                <!-- Content akan diisi oleh JavaScript -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Detail Modal untuk menampilkan sinopsis dan rating -->
+    <div id="detailModal" class="modal" onclick="closeDetailModalOutside(event)">
+        <div class="modal-content" onclick="event.stopPropagation()">
+            <span class="close" onclick="closeDetailModal()">&times;</span>
+            <div class="modal-header">
+                <div class="modal-icon" id="detailModalIcon">🎬</div>
+                <h2 class="modal-title" id="detailModalTitle">Judul Film</h2>
+                <p class="modal-subtitle" id="detailModalYear">Tahun</p>
+            </div>
+            <div style="padding: 0 10px;">
+                <div style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; padding: 12px 20px; border-radius: 12px; text-align: center; font-size: 18px; font-weight: 700; margin-bottom: 20px;">
+                    ⭐ Rating: <span id="detailModalRating">0/10</span>
+                </div>
+                <div style="background: rgba(102, 126, 234, 0.1); padding: 20px; border-radius: 12px; border-left: 4px solid #667eea;">
+                    <h3 style="color: #667eea; margin-bottom: 10px; font-size: 16px;">📖 Sinopsis</h3>
+                    <p id="detailModalSynopsis" style="color: #2d3748; line-height: 1.8; font-size: 15px;"></p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const iconElement = document.querySelector('.icon');
+        const icons = ['🎬', '🎥', '🎞️', '📽️', '🍿', '🎭', '🎪', '🎨', '🎯', '⭐', '🌟', '✨', '🎆', '🎇'];
+        let currentIconIndex = 0;
+
+        // Audio Context untuk membuat suara
+        const audioContext = new (window.AudioContext || window.webkitAudioContext)();
+
+        // Fungsi untuk memainkan suara dengan volume khusus
+        function playSoundWithVolume(frequency, duration, type, volume) {
+            const oscillator = audioContext.createOscillator();
+            const gainNode = audioContext.createGain();
+            
+            oscillator.connect(gainNode);
+            gainNode.connect(audioContext.destination);
+            
+            oscillator.frequency.value = frequency;
+            oscillator.type = type;
+            
+            gainNode.gain.setValueAtTime(volume, audioContext.currentTime);
+            gainNode.gain.exponentialRampToValueAtTime(0.01, audioContext.currentTime + duration);
+            
+            oscillator.start(audioContext.currentTime);
+            oscillator.stop(audioContext.currentTime + duration);
+        }
+
+
+
+        // Data film untuk setiap genre dan kategori
+        const filmData = {
+            action: {
+                top5: {
+                    icon: '💥',
+                    title: 'Top 5 Film Action',
+                    subtitle: 'Peringkat 1-5',
+                    films: [
+                        { rank: 1, title: 'Mad Max: Fury Road', year: 2015, rating: '8.1/10', synopsis: 'Dalam dunia post-apocalyptic, Max bergabung dengan Furiosa untuk melarikan diri dari tiran Immortan Joe dalam pengejaran mobil yang intens dan spektakuler.' },
+                        { rank: 2, title: 'The Dark Knight', year: 2008, rating: '9.0/10', synopsis: 'Batman menghadapi musuh terbesarnya, Joker, yang menciptakan kekacauan di Gotham City dan memaksa Batman untuk menghadapi dilema moral yang mendalam.' },
+                        { rank: 3, title: 'Die Hard', year: 1988, rating: '8.2/10', synopsis: 'Petugas polisi John McClane harus menyelamatkan gedung pencakar langit dari teroris yang dipimpin Hans Gruber sambil menyelamatkan istrinya.' },
+                        { rank: 4, title: 'Terminator 2: Judgment Day', year: 1991, rating: '8.6/10', synopsis: 'Cyborg pelindung dikirim kembali ke masa lalu untuk melindungi John Connor dari Terminator yang lebih mematikan, T-1000.' },
+                        { rank: 5, title: 'The Matrix', year: 1999, rating: '8.7/10', synopsis: 'Seorang programmer komputer menemukan bahwa realitas adalah simulasi dan bergabung dengan pemberontak untuk melawan mesin yang mengendalikan manusia.' }
+                    ]
+                },
+                top10: {
+                    icon: '💥',
+                    title: 'Top 6-10 Film Action',
+                    subtitle: 'Peringkat 6-10',
+                    films: [
+                        { rank: 6, title: 'John Wick', year: 2014, rating: '7.4/10', synopsis: 'Pembunuh bayaran pensiunan kembali beraksi untuk membalas dendam setelah gangster membunuh anjingnya, hadiah terakhir dari istrinya yang telah meninggal.' },
+                        { rank: 7, title: 'Speed', year: 1994, rating: '7.3/10', synopsis: 'Petugas polisi harus menjaga bus tetap berjalan di atas 50 mph atau bom yang dipasang akan meledak dalam thriller aksi berkecepatan tinggi.' },
+                        { rank: 8, title: 'The Raid', year: 2011, rating: '7.6/10', synopsis: 'Tim SWAT elit terjebak di gedung yang dikuasai geng kriminal dan harus bertarung lantai demi lantai untuk bertahan hidup.' },
+                        { rank: 9, title: 'Heat', year: 1995, rating: '8.3/10', synopsis: 'Detektif LAPD mengejar kelompok perampok bank profesional dalam pertarungan kucing dan tikus yang intens di jalanan Los Angeles.' },
+                        { rank: 10, title: 'Mission: Impossible - Fallout', year: 2018, rating: '7.7/10', synopsis: 'Ethan Hunt dan timnya berlomba melawan waktu untuk mencegah bencana global setelah misi gagal dengan aksi stunts yang memukau.' }
+                    ]
+                }
+            },
+            horror: {
+                top5: {
+                    icon: '👻',
+                    title: 'Top 5 Film Horror',
+                    subtitle: 'Peringkat 1-5',
+                    films: [
+                        { rank: 1, title: 'The Exorcist', year: 1973, rating: '8.1/10', synopsis: 'Seorang ibu putus asa meminta bantuan dua pendeta untuk melakukan eksorsisme pada putrinya yang dirasuki oleh entitas jahat yang mengerikan.' },
+                        { rank: 2, title: 'The Shining', year: 1980, rating: '8.4/10', synopsis: 'Keluarga terisolasi di hotel terpencil saat musim dingin dimana ayah perlahan kehilangan kewarasan dan menjadi ancaman bagi istri dan anaknya.' },
+                        { rank: 3, title: 'Psycho', year: 1960, rating: '8.5/10', synopsis: 'Seorang wanita yang mencuri uang menginap di motel terpencil yang dikelola oleh Norman Bates yang pemalu dan ibunya yang dominan.' },
+                        { rank: 4, title: 'Alien', year: 1979, rating: '8.5/10', synopsis: 'Kru pesawat luar angkasa komersial menghadapi makhluk alien yang mematikan dan tidak bisa dihentikan setelah salah satu awak terinfeksi.' },
+                        { rank: 5, title: 'Hereditary', year: 2018, rating: '7.3/10', synopsis: 'Setelah kematian nenek mereka, keluarga mulai mengungkap rahasia mengerikan tentang leluhur mereka dan kutukan supernatural yang menghantui.' }
+                    ]
+                },
+                top10: {
+                    icon: '👻',
+                    title: 'Top 6-10 Film Horror',
+                    subtitle: 'Peringkat 6-10',
+                    films: [
+                        { rank: 6, title: 'The Thing', year: 1982, rating: '8.2/10', synopsis: 'Tim peneliti di Antartika menghadapi alien parasit yang dapat meniru bentuk manusia sempurna, menciptakan paranoia dan ketakutan.' },
+                        { rank: 7, title: 'Halloween', year: 1978, rating: '7.7/10', synopsis: 'Pembunuh berantai Michael Myers melarikan diri dari rumah sakit jiwa dan kembali ke kampung halamannya untuk berburu korban di malam Halloween.' },
+                        { rank: 8, title: 'Get Out', year: 2017, rating: '7.7/10', synopsis: 'Seorang pria muda African-American mengunjungi keluarga pacar kulit putihnya dan menemukan rahasia mengerikan di balik keramahan mereka.' },
+                        { rank: 9, title: 'The Ring', year: 2002, rating: '7.1/10', synopsis: 'Seorang jurnalis menyelidiki video misterius yang konon membunuh penonton tujuh hari setelah menontonnya dan berlomba menyelamatkan anaknya.' },
+                        { rank: 10, title: 'IT', year: 2017, rating: '7.3/10', synopsis: 'Sekelompok anak-anak menghadapi badut jahat supernatural Pennywise yang meneror kota kecil mereka dan memangsa ketakutan anak-anak.' }
+                    ]
+                }
+            },
+            scifi: {
+                top5: {
+                    icon: '🚀',
+                    title: 'Top 5 Film Sci-Fi',
+                    subtitle: 'Peringkat 1-5',
+                    films: [
+                        { rank: 1, title: '2001: A Space Odyssey', year: 1968, rating: '8.3/10', synopsis: 'Perjalanan epik melalui ruang dan waktu mengeksplorasi evolusi manusia dan pertemuan dengan kecerdasan luar angkasa yang misterius.' },
+                        { rank: 2, title: 'Blade Runner', year: 1982, rating: '8.1/10', synopsis: 'Di masa depan dystopian, seorang blade runner harus memburu dan menghentikan replikan biotek yang melarikan diri sambil mempertanyakan hakikat kemanusiaan.' },
+                        { rank: 3, title: 'The Matrix', year: 1999, rating: '8.7/10', synopsis: 'Seorang programmer komputer menemukan bahwa realitas adalah simulasi dan bergabung dengan pemberontak untuk melawan mesin yang mengendalikan manusia.' },
+                        { rank: 4, title: 'Inception', year: 2010, rating: '8.8/10', synopsis: 'Pencuri yang mencuri rahasia korporat melalui teknologi dream-sharing diberi tugas terbalik: menanamkan ide ke dalam pikiran bawah sadar.' },
+                        { rank: 5, title: 'Interstellar', year: 2014, rating: '8.7/10', synopsis: 'Tim penjelajah melakukan perjalanan melalui lubang cacing di luar angkasa untuk memastikan kelangsungan hidup umat manusia yang terancam punah.' }
+                    ]
+                },
+                top10: {
+                    icon: '🚀',
+                    title: 'Top 6-10 Film Sci-Fi',
+                    subtitle: 'Peringkat 6-10',
+                    films: [
+                        { rank: 6, title: 'The Terminator', year: 1984, rating: '8.1/10', synopsis: 'Cyborg pembunuh dikirim dari masa depan untuk membunuh wanita yang anaknya akan memimpin perlawanan melawan mesin di masa depan.' },
+                        { rank: 7, title: 'E.T. the Extra-Terrestrial', year: 1982, rating: '7.9/10', synopsis: 'Seorang anak laki-laki kesepian berteman dengan alien terasing yang terdampar di Bumi dan membantunya untuk pulang ke rumah.' },
+                        { rank: 8, title: 'Back to the Future', year: 1985, rating: '8.5/10', synopsis: 'Remaja secara tidak sengaja dikirim kembali ke tahun 1950-an dalam mesin waktu DeLorean dan harus memastikan orang tuanya jatuh cinta.' },
+                        { rank: 9, title: 'Arrival', year: 2016, rating: '7.9/10', synopsis: 'Ahli bahasa bekerja dengan militer untuk berkomunikasi dengan alien yang tiba di Bumi dan menemukan cara berpikir yang mengubah persepsi waktu.' },
+                        { rank: 10, title: 'Alien', year: 1979, rating: '8.5/10', synopsis: 'Kru pesawat luar angkasa komersial menghadapi makhluk alien yang mematikan dan tidak bisa dihentikan setelah salah satu awak terinfeksi.' }
+                    ]
+                }
+            },
+            animation: {
+                top5: {
+                    icon: '🎨',
+                    title: 'Top 5 Film Animasi',
+                    subtitle: 'Peringkat 1-5',
+                    films: [
+                        { rank: 1, title: 'Spirited Away', year: 2001, rating: '8.6/10', synopsis: 'Gadis muda memasuki dunia supranatural penuh roh dan penyihir sambil bekerja di pemandian untuk menyelamatkan orang tuanya yang berubah menjadi babi.' },
+                        { rank: 2, title: 'Toy Story', year: 1995, rating: '8.3/10', synopsis: 'Mainan hidup bertualang ketika mereka berusaha menemukan jalan pulang setelah terpisah dari pemiliknya dalam film animasi komputer pertama.' },
+                        { rank: 3, title: 'WALL-E', year: 2008, rating: '8.4/10', synopsis: 'Robot pembersih sampah kesepian di Bumi yang ditinggalkan menemukan cinta dan tujuan ketika robot pencari bernama EVE tiba dari luar angkasa.' },
+                        { rank: 4, title: 'Toy Story 3', year: 2010, rating: '8.3/10', synopsis: 'Mainan menghadapi nasib mereka ketika Andy tumbuh dewasa dan bersiap untuk kuliah, membawa mereka pada petualangan mengharukan di tempat penitipan.' },
+                        { rank: 5, title: 'Inside Out', year: 2015, rating: '8.1/10', synopsis: 'Di dalam pikiran gadis 11 tahun, lima emosi bekerja dari kantor pusat mengendalikan perasaannya selama transisi kehidupan yang sulit.' }
+                    ]
+                },
+                top10: {
+                    icon: '🎨',
+                    title: 'Top 6-10 Film Animasi',
+                    subtitle: 'Peringkat 6-10',
+                    films: [
+                        { rank: 6, title: 'Spider-Man: Into the Spider-Verse', year: 2018, rating: '8.4/10', synopsis: 'Remaja Brooklyn menjadi Spider-Man dan bertemu versi Spider-People dari dimensi paralel untuk menghentikan ancaman terhadap semua realitas.' },
+                        { rank: 7, title: 'The Lion King', year: 1994, rating: '8.5/10', synopsis: 'Singa muda melarikan diri setelah kematian ayahnya dan harus kembali untuk mengklaim takdirnya sebagai raja yang sah dari Pride Lands.' },
+                        { rank: 8, title: 'The Incredibles', year: 2004, rating: '8.0/10', synopsis: 'Keluarga superhero pensiunan dipaksa kembali beraksi untuk menyelamatkan dunia saat menghadapi tantangan kehidupan keluarga normal.' },
+                        { rank: 9, title: 'How to Train Your Dragon', year: 2010, rating: '8.1/10', synopsis: 'Viking muda yang canggung berteman dengan naga terluka dan belajar bahwa ada lebih banyak tentang makhluk legendaris dari yang diyakini sukunya.' },
+                        { rank: 10, title: 'Monsters, Inc.', year: 2001, rating: '8.1/10', synopsis: 'Di dunia monster, dua monster bekerja di pabrik yang mengumpulkan teriakan anak-anak untuk energi hingga anak manusia masuk dan mengubah segalanya.' }
+                    ]
+                }
+            }
+        };
+
+        // Fungsi untuk membuka sub-modal dengan list film
+        function openSubModal(genre, category) {
+            const data = filmData[genre][category];
+            const subModal = document.getElementById('subModal');
+            const subModalIcon = document.getElementById('subModalIcon');
+            const subModalTitle = document.getElementById('subModalTitle');
+            const subModalSubtitle = document.getElementById('subModalSubtitle');
+            const subModalContent = document.getElementById('subModalContent');
+
+            // Set icon dan title
+            subModalIcon.textContent = data.icon;
+            subModalTitle.textContent = data.title;
+            subModalSubtitle.textContent = data.subtitle;
+
+            // Generate list film
+            let filmsHTML = '';
+            data.films.forEach((film, index) => {
+                filmsHTML += `
+                    <button class="modal-link" onclick="openDetailModal('${genre}', '${category}', ${index})">
+                        <span class="emoji">${film.rank}</span>
+                        <strong>${film.title}</strong> (${film.year})
+                    </button>
+                `;
+            });
+
+            subModalContent.innerHTML = filmsHTML;
+
+            // Tutup modal genre dan buka sub-modal
+            closeModal(genre);
+            subModal.style.display = 'block';
+        }
+
+        // Fungsi untuk menutup sub-modal
+        function closeSubModal() {
+            document.getElementById('subModal').style.display = 'none';
+            document.body.style.overflow = 'auto';
+        }
+
+        function closeSubModalOutside(event) {
+            if (event.target.id === 'subModal') {
+                closeSubModal();
+            }
+        }
+
+        // Fungsi untuk membuka detail film
+        function openDetailModal(genre, category, filmIndex) {
+            const film = filmData[genre][category].films[filmIndex];
+            
+            document.getElementById('detailModalIcon').textContent = filmData[genre][category].icon;
+            document.getElementById('detailModalTitle').textContent = film.title;
+            document.getElementById('detailModalYear').textContent = film.year;
+            document.getElementById('detailModalRating').textContent = film.rating;
+            document.getElementById('detailModalSynopsis').textContent = film.synopsis;
+            
+            // Tutup sub-modal dan buka detail modal
+            closeSubModal();
+            document.getElementById('detailModal').style.display = 'block';
+            
+            // Play sound
+            playSound(523.25, 0.1, 'sine');
+        }
+
+        // Fungsi untuk menutup detail modal
+        function closeDetailModal() {
+            document.getElementById('detailModal').style.display = 'none';
+            document.body.style.overflow = 'auto';
+        }
+
+        function closeDetailModalOutside(event) {
+            if (event.target.id === 'detailModal') {
+                closeDetailModal();
+            }
+        }
+
+        function playSound(frequency, duration, type = 'sine') {
+            const oscillator = audioContext.createOscillator();
+            const gainNode = audioContext.createGain();
+            
+            oscillator.connect(gainNode);
+            gainNode.connect(audioContext.destination);
+            
+            oscillator.frequency.value = frequency;
+            oscillator.type = type;
+            
+            gainNode.gain.setValueAtTime(0.3, audioContext.currentTime);
+            gainNode.gain.exponentialRampToValueAtTime(0.01, audioContext.currentTime + duration);
+            
+            oscillator.start(audioContext.currentTime);
+            oscillator.stop(audioContext.currentTime + duration);
+        }
+
+        function playMelody(notes) {
+            notes.forEach((note, index) => {
+                setTimeout(() => {
+                    playSound(note.freq, note.duration, note.type);
+                }, index * 100);
+            });
+        }
+
+        const genreSounds = {
+            action: [
+                { freq: 100, duration: 0.05, type: 'sawtooth' },
+                { freq: 80, duration: 0.08, type: 'sawtooth' },
+                { freq: 60, duration: 0.1, type: 'sawtooth' },
+                { freq: 200, duration: 0.15, type: 'square' },
+                { freq: 150, duration: 0.2, type: 'square' }
+            ],
+            horror: [
+                { freq: 66, duration: 0.4, type: 'sawtooth' },
+                { freq: 73, duration: 0.35, type: 'sawtooth' },
+                { freq: 69, duration: 0.4, type: 'sawtooth' },
+                { freq: 110, duration: 0.5, type: 'triangle' },
+                { freq: 55, duration: 0.6, type: 'sine' }
+            ],
+            scifi: [
+                { freq: 220, duration: 0.15, type: 'sine' },
+                { freq: 330, duration: 0.12, type: 'sine' },
+                { freq: 440, duration: 0.12, type: 'triangle' },
+                { freq: 550, duration: 0.1, type: 'triangle' },
+                { freq: 660, duration: 0.08, type: 'sine' },
+                { freq: 880, duration: 0.08, type: 'sine' },
+                { freq: 1100, duration: 0.2, type: 'sine' }
+            ],
+            animation: [
+                { freq: 523.25, duration: 0.08, type: 'square' },
+                { freq: 659.25, duration: 0.08, type: 'square' },
+                { freq: 783.99, duration: 0.08, type: 'square' },
+                { freq: 1046.50, duration: 0.08, type: 'triangle' },
+                { freq: 1318.51, duration: 0.08, type: 'triangle' },
+                { freq: 1046.50, duration: 0.08, type: 'square' },
+                { freq: 783.99, duration: 0.12, type: 'square' }
+            ]
+        };
+
+        function changeIcon() {
+            iconElement.classList.add('animate');
+            
+            setTimeout(() => {
+                currentIconIndex = (currentIconIndex + 1) % icons.length;
+                iconElement.textContent = icons[currentIconIndex];
+            }, 150);
+
+            setTimeout(() => {
+                iconElement.classList.remove('animate');
+            }, 600);
+        }
+
+        function openModal(genre) {
+            changeIcon();
+            playMelody(genreSounds[genre]);
+            document.getElementById(genre + 'Modal').style.display = 'block';
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeModal(genre) {
+            document.getElementById(genre + 'Modal').style.display = 'none';
+            document.body.style.overflow = 'auto';
+        }
+
+        function closeModalOutside(event, genre) {
+            if (event.target.id === genre + 'Modal') {
+                closeModal(genre);
+            }
+        }
+
+        // Close modal with Escape key
+        document.addEventListener('keydown', function(event) {
+            if (event.key === 'Escape') {
+                closeModal('action');
+                closeModal('horror');
+                closeModal('scifi');
+                closeModal('animation');
+                closeSubModal();
+                closeDetailModal();
+            }
+        });
+    </script>
+</body>
+  </html>
